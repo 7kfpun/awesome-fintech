@@ -90,6 +90,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 ### Others
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
+* [UnHideA Wall Street Research MCP](https://unhidea.com/en/mcp) - Remote Streamable HTTP & OAuth 2.0 MCP server providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, target-price/forecast history, and point-in-time research replay.
 
 ## Books
 * [Advanced Quantitative Finance with C++](http://shop.oreilly.com/product/9781782167228.do) - By Alonso Pena.
