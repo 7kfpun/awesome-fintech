@@ -93,12 +93,12 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
 
 ## Books
-* [FIREnomics](https://firenomics.com/) - Practical FIRE guides: savings rate, index funds, the 4% rule, and withdrawal strategy.
 * [Advanced Quantitative Finance with C++](http://shop.oreilly.com/product/9781782167228.do) - By Alonso Pena.
 * [Build Financial Software with Generative AI](https://www.manning.com/books/build-financial-software-with-generative-ai?ar=false&lpse=B&) - By Chris Kardell and Mark Brouwer.
 * [DevOps for Finance](http://www.oreilly.com/webops-perf/free/devops-for-finance.csp) - Reducing Risk through Continuous Delivery, by Jim Bird.
 * [F# for Quantitative Finance](http://shop.oreilly.com/product/9781782164623.do) - By Johan Astborg.
 * [Financial AI in Practice](https://www.manning.com/books/financial-ai-in-practice) - By Taehun Kim.
+* [FIREnomics](https://firenomics.com/) - Practical FIRE guides: savings rate, index funds, the 4% rule, and withdrawal strategy.
 * [KeepRule](https://keeprule.com/) - A curated library of decision-making principles and investment wisdom from masters like Buffett, Munger, and Dalio.
 * [Hadoop for Finance Essentials](http://shop.oreilly.com/product/9781784395162.do) - By Rajiv Tiwari.
 * [Introduction to R for Quantitative Finance](http://shop.oreilly.com/product/9781783280933.do) - By Gergely Daróczi, Michael Puhle, Edina Berlinger, Péter Csóka, Daniel Havran, Márton Michaletzky, Zsolt Tulassay, Kata Váradi, Agnes Vidovics-Dancs.
