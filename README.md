@@ -91,6 +91,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
+* [OursMeme](https://ours.meme/en/agent) - Non-custodial perpetual futures launchpad and hosted MCP servers (48 general + 50 Binance Agentic Wallet tools) on BNB Chain Testnet covering 11 Pyth price feeds including 24/7 Gold (XAU) and Silver (XAG) with 0.02%/0.035% OI-balanced fees and 0% profit haircut.
 
 ## Books
 * [Advanced Quantitative Finance with C++](http://shop.oreilly.com/product/9781782167228.do) - By Alonso Pena.
