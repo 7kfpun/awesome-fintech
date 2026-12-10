@@ -89,6 +89,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Others
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
+* [Fudaut Swiss QR-Bill & pain.001 Check](https://www.fudaut.com/en/qr-invoice-check) - Free, 100% browser-local validator for Swiss QR-bills (SPC 0200 / SIX SPS 2025 v2.3: Mod-97 IBAN/QR-IBAN IID 30000-31999, Mod-10 recursive QRR, ISO 11649 SCOR, structured address type S vs. discontinued type K) and ISO 20022 pain.001 XML files (NbOfTxs, CtrlSum, structured addresses) with zero server uploads.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
 
