@@ -46,6 +46,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 ### Javascript
 * [accounting.js](https://github.com/openexchangerates/accounting.js) - A lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies.
 * [fredApi](https://github.com/Rleahy22/fredApi) - Javascript wrapper for FRED (Federal Reserve Economic Database) API.
+* [@siebly/hyperliquid-api](https://github.com/sieblyio/hyperliquid-api) - TypeScript and JavaScript SDK for the Hyperliquid REST and WebSocket APIs, with [SDK docs](https://sieblyio.github.io/docs/hyperliquid/) and examples on [npm](https://www.npmjs.com/package/@siebly/hyperliquid-api).
 * [money.js](https://github.com/openexchangerates/money.js) - A tiny (1kb) javascript currency conversion library, for web & nodeJS.
 * [node-yahoo-finance](https://github.com/pilwon/node-yahoo-finance) - Yahoo Finance historical quotes and snapshot data downloader written in Node.js.
 
