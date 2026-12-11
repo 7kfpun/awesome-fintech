@@ -91,6 +91,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
+* [EU B2B Compliance & Factur-X API](https://compliance.bltech.tech/) - Deterministic European & French 2026 B2B compliance REST API & Remote MCP server for 31-country EU VAT, live EU Commission VIES Art. 138 consultation proofs, French INSEE SIRENE KYB, SEPA IBAN/BIC, and EN 16931 Factur-X PDF/A-3 & Peppol UBL validation/generation with SHA-256 receipts.
 
 ## Books
 * [Advanced Quantitative Finance with C++](http://shop.oreilly.com/product/9781782167228.do) - By Alonso Pena.
