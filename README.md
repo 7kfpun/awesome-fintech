@@ -89,6 +89,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Others
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
+* [Ledger & Law](https://ledgerandlaw.oriancy.com/) - Free, browser-local 2026 U.S. tax modeling suite (51-state S-Corp vs. LLC comparison, OBBBA SALT phase-out cliff, QBI Section 199A, and 1099 Safe Harbor) running client-side with zero account or data upload.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
 
