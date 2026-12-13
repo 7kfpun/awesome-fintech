@@ -45,6 +45,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Javascript
 * [accounting.js](https://github.com/openexchangerates/accounting.js) - A lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies.
+* [au-gst-invoice-validator](https://github.com/jeremy665/au-gst-invoice-validator) - Zero-dependency MIT Node.js CLI and ES module for Australian ATO Modulus-89 ABN validation, GST Act 1999 s 29-70 tax-invoice checks, mixed GST vs GST-free math, and Xero/MYOB/Cin7 API guardrails.
 * [fredApi](https://github.com/Rleahy22/fredApi) - Javascript wrapper for FRED (Federal Reserve Economic Database) API.
 * [money.js](https://github.com/openexchangerates/money.js) - A tiny (1kb) javascript currency conversion library, for web & nodeJS.
 * [node-yahoo-finance](https://github.com/pilwon/node-yahoo-finance) - Yahoo Finance historical quotes and snapshot data downloader written in Node.js.
