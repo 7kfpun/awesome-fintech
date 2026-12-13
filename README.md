@@ -91,6 +91,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
+* [Holosol](https://holosol.xyz/) - Open-source HTTP 402 (x402 v2) multi-chain RPC, Streamable HTTP MCP servers (`https://holosol.xyz/mcp`, `https://ftl.holosol.xyz/mcp`), and live Verifiable x402 Arena (`https://holosol.xyz/api/x402/arena`, 35 on-chain verifiable EV/Kelly strategies across 9 origins) with USDC micropayment settlement and MIT adapters ([GitHub](https://github.com/staccDOTsol/holosol-iaas)).
 
 ## Books
 * [Advanced Quantitative Finance with C++](http://shop.oreilly.com/product/9781782167228.do) - By Alonso Pena.
