@@ -89,6 +89,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Others
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
+* [Finatic](https://github.com/FinaticORG/finatic-skills) - Agent Skills and MCP servers for the Finatic unified brokerage API: a Developer MCP for docs and broker capabilities, and a Portfolio MCP that reads a user's own brokerage accounts with OAuth consent.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
 
