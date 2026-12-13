@@ -24,6 +24,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ## Charts
 * [amCharts](http://www.amcharts.com/stock-chart/) - Interactive JavaScript Stock Chart.
+* [Bloopa](https://bloopa.net) - Free live crypto bubble chart using CoinGecko data refreshed about every 60 seconds, plus token unlocks and staking rate pages.
 * [ChartIQ](https://www.chartiq.com/products/html5-charting-library/) - Advanced HTML5 Charting Library.
 * [Chartscout](https://chartscout.io) - Real-time crypto chart pattern detection and automated trading alerts.
 * [Highstock](https://github.com/highslide-software/highstock-release)
