@@ -40,6 +40,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Java
 * [Coherent Logic FRED Client](http://www.coherentlogic.com/wordpress/?page_id=1362)
+* [Sieve](https://github.com/AbgarSim/sieve-aml) - Sanctions and AML screening: loads 40+ official sanctions, PEP and watch lists nightly and matches names with transliteration, phonetic and fuzzy engines, as a library, CLI, REST or MCP server.
 * [TA-Lib](https://github.com/BYVoid/TA-Lib) - Technical Analysis Library (Java Maven mirror).
 * [XChange](https://github.com/timmolter/XChange) - XChange is a Java library providing a streamlined API for interacting with 50+ Bitcoin and Altcoin exchanges providing a consistent interface for trading and accessing market data.
 
