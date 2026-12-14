@@ -91,6 +91,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
+* [Webin Financial & Prediction Market API](https://webinstudio-plugins.github.io/webin-studio-products/arbitrage.html) - Live Polymarket, Kalshi v2, and Manifold cross-venue arbitrage spreads, Hyperliquid/OKX perpetual funding rates, and bilingual EN/KO South Korea KRX/KOSPI/KOSDAQ corporate signals over keyless preview REST endpoints and Streamable HTTP MCP.
 
 ## Books
 * [Advanced Quantitative Finance with C++](http://shop.oreilly.com/product/9781782167228.do) - By Alonso Pena.
