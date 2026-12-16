@@ -45,6 +45,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Javascript
 * [accounting.js](https://github.com/openexchangerates/accounting.js) - A lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies.
+* [eu-margin-vat-livre-de-police-cli](https://github.com/oriancy/eu-margin-vat-livre-de-police-cli) - Zero-dependency Node.js CLI and library implementing EU/UK VAT Margin Scheme (Art. 297 A / §25a UStG / HMRC), consignment splits, and SHA-256 tamper-evident secondhand goods registers.
 * [fredApi](https://github.com/Rleahy22/fredApi) - Javascript wrapper for FRED (Federal Reserve Economic Database) API.
 * [money.js](https://github.com/openexchangerates/money.js) - A tiny (1kb) javascript currency conversion library, for web & nodeJS.
 * [node-yahoo-finance](https://github.com/pilwon/node-yahoo-finance) - Yahoo Finance historical quotes and snapshot data downloader written in Node.js.
