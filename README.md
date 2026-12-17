@@ -91,6 +91,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
+* [Chief Index](https://chiefindex.com) - Open primary-SEC-filing database covering 9,062 active public companies, 5,756 sitting CEOs, and 37,912 sourced CEO tenures (2003 to 2026) with Form 8-K handover tracking, Item 402(v) pay-vs-performance, GAAP ROIC, Reverse DCF models, and CC BY 4.0 research CSVs ([GitHub](https://github.com/amosWeiskopf/chiefindex-open-panel)).
 
 ## Books
 * [Advanced Quantitative Finance with C++](http://shop.oreilly.com/product/9781782167228.do) - By Alonso Pena.
