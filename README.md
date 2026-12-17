@@ -91,6 +91,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
+* [Sente](https://sente.in) - Stateless European e-invoice validator & generator (EN 16931, XRechnung 3.0, ZUGFeRD 2.5, Factur-X 1.09, Peppol BIS 3.0) with German DATEV EXTF export, ISO 20022 CAMT.053 & SEPA PAIN.001 conversion (`iso.sente.in`), and a 12-tool Remote MCP server (`mcp.sente.in`).
 
 ## Books
 * [Advanced Quantitative Finance with C++](http://shop.oreilly.com/product/9781782167228.do) - By Alonso Pena.
