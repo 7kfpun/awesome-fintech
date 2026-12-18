@@ -45,6 +45,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Javascript
 * [accounting.js](https://github.com/openexchangerates/accounting.js) - A lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies.
+* [ecommerce-payment-fee-and-pod-margin-formulas](https://github.com/usoftglobal/ecommerce-payment-fee-and-pod-margin-formulas) - Zero-dependency TypeScript/JavaScript library modeling payment processing fees (Stripe, PayPal, Square, Clover, Shopify, Etsy), FX stacking, and reverse target-payout pricing.
 * [fredApi](https://github.com/Rleahy22/fredApi) - Javascript wrapper for FRED (Federal Reserve Economic Database) API.
 * [money.js](https://github.com/openexchangerates/money.js) - A tiny (1kb) javascript currency conversion library, for web & nodeJS.
 * [node-yahoo-finance](https://github.com/pilwon/node-yahoo-finance) - Yahoo Finance historical quotes and snapshot data downloader written in Node.js.
