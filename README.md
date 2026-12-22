@@ -40,6 +40,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Java
 * [Coherent Logic FRED Client](http://www.coherentlogic.com/wordpress/?page_id=1362)
+* [jNano](https://github.com/koczadly/jNano) - Java library for the Nano (XNO) cryptocurrency: node RPC queries, WebSocket notifications, block creation and signing, and unit conversion (Maven `uk.oczadly.karl:jnano`).
 * [TA-Lib](https://github.com/BYVoid/TA-Lib) - Technical Analysis Library (Java Maven mirror).
 * [XChange](https://github.com/timmolter/XChange) - XChange is a Java library providing a streamlined API for interacting with 50+ Bitcoin and Altcoin exchanges providing a consistent interface for trading and accessing market data.
 
