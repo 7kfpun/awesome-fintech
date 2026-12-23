@@ -91,6 +91,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
+* [AI K-Stock Data (aikstockdata)](https://github.com/na77tech-creator/aikstockdata) - Open data pipeline, static JSON/CSV catalog, and 12-tool hosted MCP server for 2,773 South Korean listed stocks (KOSPI, KOSDAQ, KONEX) using FSC closing prices and DART regulatory filings with no API key required ([docs](https://aikstockdata.com/en/api)). Non-commercial use with attribution; commercial redistribution is not permitted.
 
 ## Books
 * [Advanced Quantitative Finance with C++](http://shop.oreilly.com/product/9781782167228.do) - By Alonso Pena.
