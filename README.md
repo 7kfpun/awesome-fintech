@@ -37,6 +37,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 ### Go
 * [accounting](https://github.com/leekchan/accounting) - Money and currency formatting for golang.
 * [decimal](https://github.com/shopspring/decimal) - Arbitrary-precision fixed-point decimal numbers in go.
+* [nyxsynth-pqc-x402-bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 post-quantum cryptography (NIST FIPS 203 ML-KEM-768 and FIPS 204 ML-DSA-65) and HTTP 402 micro-batching settlement benchmark with exact integer fee conservation.
 
 ### Java
 * [Coherent Logic FRED Client](http://www.coherentlogic.com/wordpress/?page_id=1362)
