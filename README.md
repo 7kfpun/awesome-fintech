@@ -76,6 +76,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [yahoo-finance](https://github.com/lukaszbanasiak/yahoo-finance) - Python module to get stock data from Yahoo! Finance.
 * [ystockquote](https://github.com/cgoldberg/ystockquote) - Retrieve stock quote data from Yahoo Finance (Python module).
 * [zipline](https://github.com/quantopian/zipline) - Zipline, a Pythonic Algorithmic Trading Library.
+* [tpcopier-api-examples](https://github.com/iamkazi2050/tpcopier-api-examples) - Python and Node.js examples that read and trade cloud MetaTrader 4 and 5 accounts and verify signed webhooks.
 
 ### R
 * [FredR](https://github.com/jcizel/FredR) - R Interface to Federal Reserve Economic Data API.
