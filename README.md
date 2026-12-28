@@ -89,6 +89,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Others
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
+* [irs-iris-1099-ci-gate](https://github.com/NeuramanceHQ/irs-iris-1099-ci-gate) - Zero-dependency IRS IRIS 1099/1099-DA CSV & Pub 5718 XML compliance CI gate (retired FIRE detection, exact-cent IRC §3406/§6721, zero SSN/EIN egress) backed by a 0-import Wasm64 kernel.
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
 
