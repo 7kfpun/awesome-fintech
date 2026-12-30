@@ -89,6 +89,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Others
 * [awesome-x402](https://github.com/xpaysh/awesome-x402) - A curated list of resources for the x402 HTTP 402 payment protocol, enabling programmatic cryptocurrency payments over HTTP using USDC.
+* [ChargebackDesk](https://thechargebackdesk.com/reason-codes/) - Free Visa, Mastercard, Amex, and Stripe chargeback reason-code library and Stripe dispute response builder; for disputes we file, 15% of what you recover only if you win and never more than $250 per dispute ($0 if you lose).
 * [payment-webfont](https://github.com/orlandotm/payment-webfont) - An SVG webfont full of main payment system icons.
 * [StockCheck](https://www.getstockcheck.com/en) - Automated stock health-check, forensic accounting red-flag screening (Beneish M-Score, Altman Z-Score), and 20-year historical valuation percentile platform covering 27,000+ US, Hong Kong, and China A-Share equities.
 
