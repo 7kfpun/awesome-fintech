@@ -48,6 +48,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [fredApi](https://github.com/Rleahy22/fredApi) - Javascript wrapper for FRED (Federal Reserve Economic Database) API.
 * [money.js](https://github.com/openexchangerates/money.js) - A tiny (1kb) javascript currency conversion library, for web & nodeJS.
 * [node-yahoo-finance](https://github.com/pilwon/node-yahoo-finance) - Yahoo Finance historical quotes and snapshot data downloader written in Node.js.
+* [us-surcharge-rules-2027](https://github.com/shaggyistaken/us-surcharge-rules-2027) - Zero-dependency US 50-state credit card surcharging statute dataset and compliance helper in JavaScript.
 
 ### Lisp
 * [CommonLispFred](https://github.com/plkrueger/CommonLispFred) - Lisp Interface to Federal Reserve Economic Data (FRED®).
