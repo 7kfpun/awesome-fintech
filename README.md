@@ -45,6 +45,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 
 ### Javascript
 * [accounting.js](https://github.com/openexchangerates/accounting.js) - A lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies.
+* [edgar-xbrl](https://github.com/vovanmix-oss/edgar-xbrl) - Zero-dependency TypeScript SEC EDGAR client and point-in-time US-GAAP/IFRS XBRL financial normalizer with Form 4 and 13F-HR XML parsers.
 * [fredApi](https://github.com/Rleahy22/fredApi) - Javascript wrapper for FRED (Federal Reserve Economic Database) API.
 * [money.js](https://github.com/openexchangerates/money.js) - A tiny (1kb) javascript currency conversion library, for web & nodeJS.
 * [node-yahoo-finance](https://github.com/pilwon/node-yahoo-finance) - Yahoo Finance historical quotes and snapshot data downloader written in Node.js.
