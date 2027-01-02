@@ -69,6 +69,7 @@ A curated list of amazingly awesome financial libraries, resources and shiny thi
 * [fdnpy](https://github.com/financialdatanet/fdnpy) - A Python SDK for FinancialData.Net API, Real-time & Historical Stock Market Data.
 * [fred](https://github.com/zachwill/fred) - Python wrapper for the St. Louis Fed's FRED API.
 * [fredapi](https://github.com/mortada/fredapi) - Python API for FRED (Federal Reserve Economic Data) and ALFRED (Archival FRED)
+* [funding-rate-arb-scanner](https://github.com/Auren1c/funding-rate-arb-scanner) - Zero-dependency Python CLI normalizing 5-exchange perpetual funding-rate arbitrage spreads (Hyperliquid, dYdX v4, Binance, Bybit, Gate.io) net of taker fees.
 * [googlefinance](https://github.com/hongtaocai/googlefinance) - Python module to get real-time stock data from Google Finance API.
 * [money](https://github.com/carlospalol/money) - Python money class with optional CLDR-backed locale-aware formatting and an extensible currency exchange solution.
 * [pyfolio](https://github.com/quantopian/pyfolio) - Portfolio and risk analytics in Python.
